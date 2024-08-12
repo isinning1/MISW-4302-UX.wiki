@@ -1,8 +1,33 @@
-Wiki del Proyecto de UX "Alarma App"
+# Wiki del Proyecto de UX "Alarma App"
+
+##  Integrantes del Equipo Desarrollador MISW-4302 **Grupo  ** 
+
+| Nombre             | Correo                         |
+|--------------------|--------------------------------|
+| Dario Buitrago | da.buitragoc1@uniandes.edu.co |
+| Irina Sinning | i.sinning@uniandes.edu.co      |
 
 
+Las reuniones de trabajo establecidas son:
+
+* Lunes: 8:00 p.m. Reunión Inicial
+* Miércoles: 8:00 p.m. Reunión de seguimiento o cierre de actividades 
+* Sábado o Domingo: 8:00 p.m. Reunión Opcional para cierre de actividades 
 
 
+## Enlaces al Repositorio del Proyecto
+* [README]()
+* [WIKI]() 
+* [Arquitectura de información]()
+* [Código General de Aplicación Front End Web ]()
+* [Código General de Aplicación Front End móvil ]()
+* [Entregables Evaluables por Semanas]() 
+* [Sustentaciones en Video]()
+* [Documentación Páginas de la wiki del Proyecto]()
+* [Documentos PDF del Proyecto]()
+
+
+## Entregas del Proyecto
 
 ## Semana 1 UX Research
 - **Actividad:** 
@@ -31,6 +56,7 @@ Wiki del Proyecto de UX "Alarma App"
   - Mapa de navegación
   - Lista de funcionalidades
   - MVP list
+
 - **Entregable Evaluable Semana 2:**
   - Documento consolidado de la Investigación de usuarios.
   - Diagrama User Journey
