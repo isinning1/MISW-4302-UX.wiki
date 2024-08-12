@@ -1,6 +1,6 @@
 # Wiki del Proyecto de UX "Alarma App"
 
-##  Integrantes del Equipo Desarrollador MISW-4302 **Grupo  ** 
+##  Integrantes del Equipo UX-Mejoramiento-de-la-experiencia-de-ususario MISW-4302 **Grupo  ** 
 
 | Nombre             | Correo                         |
 |--------------------|--------------------------------|
